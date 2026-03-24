@@ -27,7 +27,7 @@ onUnmounted(() => {
     
     <nav class="fixed top-0 w-full z-50 px-6 md:px-12 py-8 flex justify-between items-center mix-blend-difference text-white">
       <router-link to="/" class="text-2xl font-serif italic tracking-tighter">
-        Archi.Vault
+        Archi Vault
       </router-link>
 
       <div class="hidden md:flex space-x-12 text-[10px] uppercase tracking-[0.4em] font-bold">
